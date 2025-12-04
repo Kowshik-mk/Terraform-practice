@@ -1,0 +1,23 @@
+# Local terraform directories
+.terraform/
+**/.terraform/
+
+# State files
+terraform.tfstate
+terraform.tfstate.backup
+**/terraform.tfstate
+**/terraform.tfstate.backup
+
+# Provider plugins
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+**/.terraform.lock.hcl
+
+# Crash logs
+crash.log
+
+# Ignore tfvars with secrets
+*.tfvars
+*.auto.tfvars
+
